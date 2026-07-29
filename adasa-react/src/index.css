@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Poppins:wght@400;600;700&display=swap');
+
+:root {
+  --bg: #121212;
+  --bg-card: #1a1a1a;
+  --border: #2e303a;
+  --text: #9ca3af;
+  --text-h: #f3f4f6;
+  --accent: #C5A059;
+  --accent-bg: rgba(197, 160, 89, 0.15);
+  --shadow: rgba(0, 0, 0, 0.5) 0 10px 20px -3px;
+
+  --sans: 'Cairo', 'Segoe UI', Roboto, sans-serif;
+  --heading: 'Cairo', 'Poppins', sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 18px/145% var(--sans);
+  color-scheme: dark;
+  color: var(--text);
+  background-color: var(--bg);
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  direction: rtl;
+}
+
+#root {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+/* العناوين والنصوص */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--heading);
+  font-weight: 700;
+  color: var(--text-h) !important;
+}
+
+p {
+  color: var(--text) !important;
+}
+
+/* الكروت */
+.card {
+  background-color: var(--bg-card) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 12px !important;
+  box-shadow: var(--shadow);
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: var(--accent) !important;
+}
+
+/* 🎯 الشكل الموحد لكل الأزرار في المنصة */
+.btn {
+  background-color: #1f2937 !important;
+  color: #f3f4f6 !important;
+  border: 1px solid #374151 !important;
+  border-radius: 8px !important;
+  padding: 8px 18px !important;
+  font-weight: 600 !important;
+  transition: all 0.3s ease !important;
+}
+
+/* شكل الزرار لما يقف عليه الماوس */
+.btn:hover {
+  background-color: #2a3441 !important;
+  border-color: var(--accent) !important;
+  color: var(--accent) !important;
+}
+
+/* 🎯 ثبات اللون الذهبي لما تضغط على الزرار (Active / Selected) */
+.btn.active,
+.btn:active,
+.btn-primary,
+.btn-gold {
+  background-color: var(--accent) !important;
+  color: #000000 !important;
+  border-color: var(--accent) !important;
+  font-weight: 700 !important;
+  box-shadow: 0 0 12px rgba(197, 160, 89, 0.4) !important;
+}
+
+.btn:focus {
+  box-shadow: 0 0 0 0.2rem var(--accent-bg) !important;
+}
+
+/* مربعات البحث والمُدخلات */
+.form-control {
+  background-color: #1a1a1a !important;
+  color: #ffffff !important;
+  border: 1px solid #374151 !important;
+  border-radius: 8px !important;
+}
+
+.form-control::placeholder {
+  color: #9ca3af !important;
+  opacity: 1 !important;
+}
+
+.form-control:focus {
+  border-color: var(--accent) !important;
+  box-shadow: 0 0 0 0.2rem var(--accent-bg) !important;
+}
